@@ -1,0 +1,16 @@
+{
+    "name": "Mitsuki.AnimTester.Editor",
+    "rootNamespace": "Mitsuki.AnimTester.Editor",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

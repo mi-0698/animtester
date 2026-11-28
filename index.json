@@ -1,0 +1,29 @@
+{
+  "name": "AnimTester",
+  "id": "com.mi-0698.animtester",
+  "url": "https://mi-0698.github.io/animtester/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.animtester": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.animtester",
+          "version": "1.0.0",
+          "displayName": "AnimTester",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/animtester/releases/download/v1.0.0/com.mi-0698.animtester-1.0.0.zip",
+          "zipSHA256": "33a980c4de26a86a80dbae687b8dbccb9826b6916bbfef89a2f98f86ce0d12f4"
+        }
+      }
+    }
+  }
+}

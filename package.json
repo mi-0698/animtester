@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.animtester",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "AnimTester",
-  "description": "",
+  "description": "アニメーションの遷移をプレイモードに入らずに確認",
   "unity": "2022.3",
   "license": "MIT",
   "author": {

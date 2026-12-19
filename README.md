@@ -1,6 +1,6 @@
 # AnimTester
 
-Unity / VRChat tool package.
+アニメーションの遷移をプレイモードに入らずに確認
 
 ## Package Info
 - **Package Name**: `com.mi-0698.animtester`

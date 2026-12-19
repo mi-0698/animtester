@@ -22,6 +22,23 @@
           "vpmDependencies": {},
           "url": "https://github.com/mi-0698/animtester/releases/download/v1.0.0/com.mi-0698.animtester-1.0.0.zip",
           "zipSHA256": "33a980c4de26a86a80dbae687b8dbccb9826b6916bbfef89a2f98f86ce0d12f4"
+        },
+        "1.0.1": {
+          "name": "com.mi-0698.animtester",
+          "version": "1.0.1",
+          "displayName": "AnimTester",
+          "description": "アニメーションの遷移をプレイモードに入らずに確認",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/animtester/releases/download/v1.0.1/com.mi-0698.animtester-1.0.1.zip",
+          "zipSHA256": "bd9e0bd94983351441e028f7149a484a42ba3965ece4cd6f85ac5e13c138006e"
         }
       }
     }
